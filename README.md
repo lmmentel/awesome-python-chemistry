@@ -142,6 +142,7 @@ Inspired by [awesome-python](https://awesome-python.com).
 - [pysic](https://github.com/thynnine/pysic) - A calculator incorporating various empirical pair and many-body potentials.
 - [Pyscf](https://github.com/sunqm/pyscf) - A quantum chemistry package written in Python.
 - [pyvib2](http://pyvib2.sourceforge.net/) - A program for analyzing vibrational motion and vibrational spectra.
+- [Quachem Workbench](https://github.com/quachem/quachem-workbench) - Workbench for small-molecule quantum chemistry that runs PySCF and GPU4PySCF on a local machine, over SSH or on a Slurm cluster, with a browser interface and a command line.
 - [RDKit](http://www.rdkit.org/) - Open-Source Cheminformatics Software.
 - [ReNView](https://github.com/VlachosGroup/ReNView/wiki/Reaction-Network-Viewer-(ReNView)-Usage-Instructions) - A program to visualize reaction networks.
 - [stk](https://github.com/lukasturcani/stk) - A library for building, manipulating, analyzing and automatic design of molecules.
