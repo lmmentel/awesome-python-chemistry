@@ -52,6 +52,7 @@ Inspired by [awesome-python](https://awesome-python.com).
 - [symmetry](http://pythonhosted.org/symmetry/) - Symmetry is a library for materials symmetry analysis.
 - [stk](https://github.com/lukasturcani/stk) - A library for building, manipulating, analyzing and automatic design of molecules, including a genetic algorithm.
 - [spectrochempy](https://github.com/spectrochempy/spectrochempy) - A library for processing, analyzing and modeling spectroscopic data.
+- [SciForge](https://github.com/shobhitvats/sciforge) - Local-first reproducible scientific workbench integrating RDKit ADME/Lipinski filtering, Tanimoto similarity, Bemis-Murcko scaffolds, and RO-Crate provenance (Apache-2.0).
 
 ## Machine Learning
 
