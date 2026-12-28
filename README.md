@@ -54,7 +54,7 @@ Inspired by [awesome-python](https://awesome-python.com).
 - [stk](https://github.com/lukasturcani/stk) - A library for building, manipulating, analyzing and automatic design of molecules, including a genetic algorithm.
 - [spectrochempy](https://github.com/spectrochempy/spectrochempy) - A library for processing, analyzing and modeling spectroscopic data.
 - [XRDKit](https://github.com/NabKh/XRDKit) - Powder X-ray diffraction reference patterns from CIF/POSCAR files, the Crystallography Open Database and Materials Project, with observed-simulated difference plots and an interactive web app.
-
+- [PySharada](https://github.com/Mohankurra/PySharada) - A Python-based project for chemistry-related applications and molecular information processing.
 ## Machine Learning
 
 *Packages and tools for employing machine learning and data science in chemistry.*
